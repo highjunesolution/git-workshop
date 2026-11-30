@@ -19,6 +19,7 @@ const employees: Employee[] = [
 ];
 
 function searchEmployee(name: string) {
+  if (!name) return [];
   return employees.filter((employee) =>
     employee.name.toLowerCase().includes(name.toLowerCase()),
   );
