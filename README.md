@@ -7,8 +7,8 @@
 <p align="center">
   <img alt="Git" src="https://img.shields.io/badge/Git-Workshop-F05032?logo=git&logoColor=white">
   <img alt="Hands-on" src="https://img.shields.io/badge/Learning-Hands--on-2563EB">
-  <img alt="Available workshops" src="https://img.shields.io/badge/Workshops-11%20of%2025-16A34A">
-  <img alt="Completed phases" src="https://img.shields.io/badge/Phases-3%20of%208-7C3AED">
+  <img alt="Available workshops" src="https://img.shields.io/badge/Workshops-13%20of%2025-16A34A">
+  <img alt="Completed phases" src="https://img.shields.io/badge/Phases-4%20of%208-7C3AED">
 </p>
 
 ---
@@ -17,9 +17,9 @@
 
 Repository นี้เป็นหลักสูตร Git แบบลงมือปฏิบัติสำหรับผู้เริ่มต้น วางแผนเนื้อหาไว้ทั้งหมด **25 Workshop ใน 8 Phase** ตั้งแต่พื้นฐาน Git ไปจนถึง GitHub, การทำงานร่วมกับทีม, Release และหัวข้อระดับ Professional
 
-ปัจจุบันมีบทเรียนพร้อมใช้งานถึง **Workshop 11** ครอบคลุม 3 Phase แรกและเริ่มเข้าสู่ Phase 4 ตั้งแต่พื้นฐาน Local Git ได้แก่ Commit, Diff, Staging, Undo, Branch, Merge Conflict และ Stash ไปจนถึงการเชื่อม GitHub, ตั้งค่า Remote และแลกเปลี่ยนงานด้วย Fetch, Pull และ Push
+ปัจจุบันมีบทเรียนพร้อมใช้งานถึง **Workshop 13** ครอบคลุม 4 Phase แรกและเริ่มเข้าสู่ Phase 5 ตั้งแต่พื้นฐาน Local Git ได้แก่ Commit, Diff, Staging, Undo, Branch, Merge Conflict และ Stash ไปจนถึง GitHub, Fetch / Pull / Push, Pull Request และ Code Review
 
-บทเรียนล่าสุดมี Lab จำลอง Developer สองคนผ่าน Repository สองโฟลเดอร์ พร้อมแผนภาพอธิบาย Local Branch, Remote-tracking Branch และการรวมงานเมื่อ History แยกสาย ส่วน Pull Request, Code Review และ workflow ขั้นสูงอยู่ในแผนพัฒนาลำดับถัดไป
+บทเรียนล่าสุดนำ workflow ของทีมมาใช้กับ **Node.js / Express** ผ่านการเพิ่ม API ใน Feature Branch และเปิด PR พร้อมเรียนรู้การเลือกไฟล์เข้า Git, การเก็บ Lockfile, การใช้ `.gitignore` และการจัดการ `.env` ส่วน Prisma / Database Migration และ workflow ขั้นสูงอยู่ในแผนพัฒนาลำดับถัดไป
 
 ดูขอบเขตหลักสูตรทั้งหมดได้ที่ [Git Roadmap](context.md)
 
@@ -30,13 +30,13 @@ Repository นี้เป็นหลักสูตร Git แบบลงม�
 | 1 | 01–03 | พื้นฐาน Git, Diff และ Commit ที่มีคุณภาพ | **พร้อมเรียน** |
 | 2 | 04–06 | Staging, `.gitignore` และการย้อนการเปลี่ยนแปลง | **พร้อมเรียน** |
 | 3 | 07–09 | Branch, Merge Conflict และ Stash | **พร้อมเรียน** |
-| 4 | 10–12 | GitHub, Remote Repository และ Pull Request | **พร้อมเรียน 10–11**; บท 12 ตาม Roadmap |
-| 5 | 13–16 | Git กับ Node.js, Prisma, ASP.NET และ Legacy Project | ตาม Roadmap |
+| 4 | 10–12 | GitHub, Remote Repository และ Pull Request | **พร้อมเรียน** |
+| 5 | 13–16 | Git กับ Node.js, Prisma, ASP.NET และ Legacy Project | **พร้อมเรียน 13**; บท 14–16 ตาม Roadmap |
 | 6 | 17–19 | Team Workflow, Tag, Release และ Hotfix | ตาม Roadmap |
 | 7 | 20–22 | การแก้ข้อผิดพลาด Git ที่พบบ่อย | ตาม Roadmap |
 | 8 | 23–25 | History, Rebase และ GitHub Actions | ตาม Roadmap |
 
-> **Current milestone:** เชื่อม Local Git กับ GitHub และฝึกรับ–ส่ง Commit ระหว่างผู้พัฒนาด้วย Fetch, Pull และ Push แล้ว บทถัดไปคือ Pull Request + Code Review
+> **Current milestone:** ใช้ Git กับ Node.js / Express ผ่าน Feature Branch, Pull Request และ Code Review พร้อมจัดการ Dependency และ Environment Config แล้ว บทถัดไปคือ Git + Prisma / Database Migration
 
 ## ผลลัพธ์จากบทเรียนปัจจุบัน
 
@@ -52,6 +52,11 @@ Repository นี้เป็นหลักสูตร Git แบบลงม�
 - แยกความต่างระหว่าง `main`, `origin/main` และ Branch จริงบน GitHub
 - ตรวจสอบงานใหม่ด้วย Fetch, รวมงานด้วย Pull และส่ง Commit ด้วย Push
 - อ่านสถานะ Ahead, Behind และ Diverged พร้อมฝึกรวม History เมื่อ Push ถูก Reject
+- เปิด Pull Request โดยเลือก Base / Compare และอธิบายการเปลี่ยนแปลงกับผลทดสอบได้
+- แก้ตาม Code Review และส่ง Commit เพิ่มเข้า PR เดิม
+- เปรียบเทียบ Merge commit, Squash และ Rebase พร้อมอัปเดต Local หลัง Merge
+- เลือกไฟล์เข้า Git สำหรับ Node.js / Express และเก็บ Lockfile ให้ตรงกับ Package Manager
+- จัดการ `.env`, `.env.example` และหยุด Track ไฟล์ที่เผลอ Commit
 
 ## บทเรียนที่พร้อมใช้งาน
 
@@ -68,8 +73,10 @@ Repository นี้เป็นหลักสูตร Git แบบลงม�
 | 09 | [พักงานชั่วคราวด้วย Git Stash](workshop09_stash/DOCS.md) | `stash`, `list`, `apply`, `pop` และการสลับงานด่วน |
 | 10 | [เชื่อม Local Git กับ GitHub](workshop10_local_remote/DOCS.md) | `remote`, `origin`, `clone`, `push -u` และ Upstream Tracking |
 | 11 | [รับ–ส่งงานด้วย Fetch / Pull / Push](workshop11_pull_fetch_push/DOCS.md) | `fetch`, `pull`, `push`, Ahead / Behind / Diverged และ Lab Developer A/B |
+| 12 | [Pull Request และ Code Review](workshop12_pull_request_code_review/DOCS.md) | Base / Compare, Review, Approval, Merge Methods และ Cleanup Branch |
+| 13 | [ใช้ Git กับ Node.js / Express](workshop13_git_nodeexpress/DOCS.md) | `.gitignore`, Environment Config, Lockfile และ Feature / API Workflow |
 
-**บทถัดไปตาม Roadmap:** Workshop 12 — Pull Request + Code Review
+**บทถัดไปตาม Roadmap:** Workshop 14 — Git + Prisma / Database Migration
 
 ## ความต้องการเบื้องต้น
 
@@ -77,7 +84,8 @@ Repository นี้เป็นหลักสูตร Git แบบลงม�
 - Terminal เช่น PowerShell, Command Prompt, Terminal หรือ Git Bash
 - Text editor ที่ถนัด เช่น [Visual Studio Code](https://code.visualstudio.com/)
 - ความรู้พื้นฐานเกี่ยวกับการใช้คำสั่งใน Terminal เล็กน้อย
-- บัญชี GitHub และอินเทอร์เน็ตสำหรับ Workshop 10–11 รวมถึง Repository สำหรับฝึกที่สามารถ Push ได้
+- บัญชี GitHub และอินเทอร์เน็ตสำหรับ Workshop 10–13 รวมถึง Repository สำหรับฝึกที่สามารถ Push ได้
+- Node.js และ npm สำหรับ Lab ใน Workshop 13; หากใช้โปรเจกต์ตัวอย่างแนบ ให้เตรียม pnpm ตาม `packageManager` ใน `package.json`
 
 ตรวจสอบว่า Git พร้อมใช้งานด้วยคำสั่ง:
 
@@ -107,6 +115,22 @@ git --version
 > [!IMPORTANT]
 > Workshop หลายบทจะสร้าง Commit, Branch หรือเปลี่ยนแปลงประวัติ Git ควรฝึกใน Repository ที่ Clone หรือสำเนาส่วนตัว และไม่ควรทดลองกับโปรเจกต์งานจริงโดยตรง
 
+## โปรเจกต์ตัวอย่าง Workshop 13
+
+โฟลเดอร์ [employee-api](workshop13_git_nodeexpress/employee-api/package.json) เป็น Express API ที่ใช้ **pnpm + TypeScript + ES Modules** โดยมีโค้ดหลักที่ [src/app.ts](workshop13_git_nodeexpress/employee-api/src/app.ts)
+
+จาก root ของ Repository ใช้คำสั่ง:
+
+```bash
+cd workshop13_git_nodeexpress/employee-api
+pnpm install --frozen-lockfile
+pnpm exec tsx src/app.ts
+```
+
+เปิด `http://localhost:3000/api/employees` เพื่อดูรายการพนักงาน และกด `Ctrl+C` เพื่อหยุด Server
+
+ส่วน Lab ที่สร้างโปรเจกต์ใหม่ใน [เอกสาร Workshop 13](workshop13_git_nodeexpress/DOCS.md) ใช้ **npm + JavaScript แบบ CommonJS** ให้เลือกคำสั่งและ Lockfile ให้ตรงกับโปรเจกต์ที่ฝึก
+
 ## แนวทางการเรียนที่แนะนำ
 
 ```text
@@ -117,8 +141,9 @@ git --version
 - พิมพ์คำสั่งด้วยตนเองแทนการคัดลอกทั้งหมด เพื่อให้คุ้นเคยกับรูปแบบคำสั่ง
 - ใช้ `git status`, `git diff` และ `git log --oneline` ตรวจสอบผลลัพธ์เป็นระยะ
 - หากผลลัพธ์ไม่ตรงกับเอกสาร ให้หยุดตรวจสอบสถานะก่อนใช้คำสั่งถัดไป
-- ใน Workshop 10–11 ให้ตรวจสอบ Remote และ Branch ปัจจุบันก่อนรับ–ส่งงาน
-- เปิด Workshop 11 บน GitHub หรือ Markdown Preview ที่รองรับ Mermaid เพื่อดูแผนภาพประกอบ
+- ใน Workshop 10–13 ให้ตรวจสอบ Remote และ Branch ปัจจุบันก่อนรับ–ส่งงาน
+- เปิด Workshop 11–13 บน GitHub หรือ Markdown Preview ที่รองรับ Mermaid เพื่อดูแผนภาพประกอบ
+- ใน Workshop 13 ให้ตรวจว่าไม่มี `.env`, Secret จริง หรือ `node_modules/` อยู่ใน Staged Diff ก่อน Commit
 
 ## โครงสร้าง Repository
 
@@ -136,7 +161,11 @@ git-workshop/
 ├── workshop08_merge_conflict/
 ├── workshop09_stash/
 ├── workshop10_local_remote/
-└── workshop11_pull_fetch_push/
+├── workshop11_pull_fetch_push/
+├── workshop12_pull_request_code_review/
+└── workshop13_git_nodeexpress/
+    ├── DOCS.md
+    └── employee-api/               # Express + TypeScript + pnpm
 ```
 
 แต่ละโฟลเดอร์มีเอกสาร `DOCS.md` และไฟล์ตัวอย่างสำหรับใช้ทดลองใน Workshop นั้น ๆ
@@ -161,6 +190,9 @@ git-workshop/
 | Push ครั้งแรกและตั้ง Upstream | `git push -u origin <branch>` |
 | Push หลังตั้ง Upstream แล้ว | `git push` |
 | ดู Branch และ Upstream | `git branch -vv` |
+| ลบ Local Branch ที่รวมงานแล้ว | `git branch -d <branch>` |
+| Cleanup Reference ของ Remote Branch ที่ถูกลบ | `git fetch origin --prune` |
+| หยุด Track ไฟล์ โดยเก็บไฟล์ในเครื่องไว้ | `git rm --cached <file>` |
 
 ---
 
