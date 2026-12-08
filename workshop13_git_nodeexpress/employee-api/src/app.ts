@@ -1,4 +1,4 @@
-import express, { type Response } from "express";
+import express, { type Request, type Response } from "express";
 
 type User = {
   id: number;
@@ -10,6 +10,8 @@ interface AppResponse<T = void> {
   message?: string;
   result?: T
 }
+
+type CreateEmployeeBody = Pick<User, "name">
 
 const app = express();
 
@@ -52,6 +54,29 @@ app.get("/api/employees/:id", (req, res:Response<AppResponse<User>>)=>{
     result: employee
   })
 })
+
+app.post("/api/employees", (req:Request<{},{}, CreateEmployeeBody>, res:Response<AppResponse<User>>)=>{
+  const { name } = req.body
+
+  if(!name) {
+    return res.status(400).json({
+      success: false,
+      message: "Name is required"
+    })
+  }
+
+  const employee = {
+    id: users.length + 1,
+    name,
+  }
+
+  users.push(employee);
+
+  return res.status(201).json({
+    success: true,
+    result: employee
+  })
+});
 
 app.listen(3000, ()=>{
     console.log(`Server is running on port 3000`)
