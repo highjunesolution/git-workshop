@@ -31,6 +31,14 @@ app.get("/api/employees", (req, res) => {
 
 app.get("/api/employees/:id", (req, res:Response<AppResponse<User>>)=>{
   const id = Number(req.params.id);
+
+  if(!Number.isInteger(id)) {
+    return res.status(400).json({
+      success: false,
+      message: "Invalid employee id"
+    })
+  }
+
   const employee = users.find(e=>e.id === id)
   if(!employee) {
     return res.status(404).json({
