@@ -1,0 +1,10 @@
+@base_url = http://localhost:3000
+
+###
+POST {{base_url}}/api/employee/create
+Content-Type: application/json
+
+{
+    "empCode": "236002",
+    "name": "Jirayu"
+}
